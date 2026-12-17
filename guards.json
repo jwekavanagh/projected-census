@@ -1,0 +1,2851 @@
+{
+  "ProjectedCensus": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.02,
+    "peak_job_commit_gib": 2.189,
+    "minimum_available_gib": 5.084
+  },
+  "ProjectedCensusBinaryLinear": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.22,
+    "peak_job_commit_gib": 0.482,
+    "minimum_available_gib": 6.765
+  },
+  "ProjectedCensusDAG": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.42,
+    "peak_job_commit_gib": 2.259,
+    "minimum_available_gib": 4.998
+  },
+  "ProjectedCensusFV2A": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.455,
+    "minimum_available_gib": 4.816
+  },
+  "ProjectedCensusFV2SequentialStorage": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.24,
+    "peak_job_commit_gib": 2.269,
+    "minimum_available_gib": 5.01
+  },
+  "ProjectedCensusFV2Short": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.82,
+    "peak_job_commit_gib": 0.481,
+    "minimum_available_gib": 6.742
+  },
+  "ProjectedCensusFV2BinaryBase": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.185,
+    "minimum_available_gib": 5.072
+  },
+  "ProjectedCensusFV2Envelope": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.42,
+    "peak_job_commit_gib": 0.499,
+    "minimum_available_gib": 6.753
+  },
+  "ProjectedCensusFV2D": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.03,
+    "peak_job_commit_gib": 2.167,
+    "minimum_available_gib": 5.07
+  },
+  "ProjectedCensusFV2E": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.63,
+    "peak_job_commit_gib": 1.89,
+    "minimum_available_gib": 5.436
+  },
+  "ProjectedCensusFV2Existence": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.883,
+    "minimum_available_gib": 4.416
+  },
+  "ProjectedCensusFV2Field": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 8.03,
+    "peak_job_commit_gib": 3.128,
+    "minimum_available_gib": 4.152
+  },
+  "ProjectedCensusFV2G": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.33,
+    "peak_job_commit_gib": 1.882,
+    "minimum_available_gib": 5.432
+  },
+  "ProjectedCensusFV2Kernel": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.22,
+    "peak_job_commit_gib": 1.908,
+    "minimum_available_gib": 5.412
+  },
+  "ProjectedCensusFV2PaddingCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 1.62,
+    "peak_job_commit_gib": 0.466,
+    "minimum_available_gib": 6.809
+  },
+  "ProjectedCensusFV2Parameter": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.22,
+    "peak_job_commit_gib": 1.958,
+    "minimum_available_gib": 5.375
+  },
+  "ProjectedCensusFV2Quadratic": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.085,
+    "minimum_available_gib": 5.27
+  },
+  "ProjectedCensusFV2Roots": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.83,
+    "peak_job_commit_gib": 2.461,
+    "minimum_available_gib": 4.84
+  },
+  "ProjectedCensusFV8": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.188,
+    "minimum_available_gib": 5.132
+  },
+  "ProjectedCensusGreedy": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 8.43,
+    "peak_job_commit_gib": 3.136,
+    "minimum_available_gib": 4.21
+  },
+  "ProjectedCensusVerification": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.93,
+    "peak_job_commit_gib": 2.366,
+    "minimum_available_gib": 4.958
+  },
+  "ProjectedCensusFV2Gauss": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 1.967,
+    "minimum_available_gib": 5.293
+  },
+  "ProjectedCensusDecoder": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.02,
+    "peak_job_commit_gib": 2.281,
+    "minimum_available_gib": 4.942
+  },
+  "ProjectedCensusFV2AdditionMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.94,
+    "peak_job_commit_gib": 2.262,
+    "minimum_available_gib": 5.043
+  },
+  "ProjectedCensusFV2Hash": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 8.03,
+    "peak_job_commit_gib": 2.497,
+    "minimum_available_gib": 4.762
+  },
+  "ProjectedCensusFV2Span": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.83,
+    "peak_job_commit_gib": 3.136,
+    "minimum_available_gib": 4.128
+  },
+  "ProjectedCensusFV2Selector": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.83,
+    "peak_job_commit_gib": 1.951,
+    "minimum_available_gib": 5.348
+  },
+  "ProjectedCensusFV2QuadraticField": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.082,
+    "minimum_available_gib": 5.157
+  },
+  "ProjectedCensusFV2RootTable": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 2.468,
+    "minimum_available_gib": 4.839
+  },
+  "ProjectedCensusFV8B": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.03,
+    "peak_job_commit_gib": 2.204,
+    "minimum_available_gib": 5.104
+  },
+  "ProjectedCensusFV2ShiftMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.94,
+    "peak_job_commit_gib": 2.274,
+    "minimum_available_gib": 5.041
+  },
+  "ProjectedCensusFV2Interpolation": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.02,
+    "peak_job_commit_gib": 2.468,
+    "minimum_available_gib": 4.782
+  },
+  "ProjectedCensusFV2Projection": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.483,
+    "minimum_available_gib": 4.824
+  },
+  "ProjectedCensusFV2Search": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 2.508,
+    "minimum_available_gib": 4.832
+  },
+  "ProjectedCensusFV2Tower": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.43,
+    "peak_job_commit_gib": 3.134,
+    "minimum_available_gib": 4.216
+  },
+  "ProjectedCensusFV2RecursiveField": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.83,
+    "peak_job_commit_gib": 2.279,
+    "minimum_available_gib": 5.045
+  },
+  "ProjectedCensusFV2RootSearch": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.48,
+    "peak_job_commit_gib": 2.466,
+    "minimum_available_gib": 5.042
+  },
+  "ProjectedCensusFV8C": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 9.05,
+    "peak_job_commit_gib": 2.22,
+    "minimum_available_gib": 6.299
+  },
+  "ProjectedCensusFV2Reduction": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.84,
+    "peak_job_commit_gib": 2.472,
+    "minimum_available_gib": 6.032
+  },
+  "ProjectedCensusFV2Shift": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.83,
+    "peak_job_commit_gib": 2.814,
+    "minimum_available_gib": 5.768
+  },
+  "ProjectedCensusFV2Enumeration": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 8.44,
+    "peak_job_commit_gib": 2.539,
+    "minimum_available_gib": 6.043
+  },
+  "ProjectedCensusFV2Reciprocal": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.268,
+    "minimum_available_gib": 6.277
+  },
+  "ProjectedCensusFV2Word": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.05,
+    "peak_job_commit_gib": 2.28,
+    "minimum_available_gib": 6.311
+  },
+  "ProjectedCensusFV2Long": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.43,
+    "peak_job_commit_gib": 2.484,
+    "minimum_available_gib": 6.119
+  },
+  "ProjectedCensusFV8D": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.43,
+    "peak_job_commit_gib": 2.22,
+    "minimum_available_gib": 6.404
+  },
+  "ProjectedCensusFV2Raw": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.813,
+    "minimum_available_gib": 5.818
+  },
+  "ProjectedCensusFV2Generator": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.42,
+    "peak_job_commit_gib": 2.326,
+    "minimum_available_gib": 6.309
+  },
+  "ProjectedCensusFV2Coordinates": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.511,
+    "minimum_available_gib": 6.118
+  },
+  "ProjectedCensusFV2WordMul": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.67,
+    "peak_job_commit_gib": 2.287,
+    "minimum_available_gib": 6.348
+  },
+  "ProjectedCensusFV8E": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.62,
+    "peak_job_commit_gib": 2.212,
+    "minimum_available_gib": 6.413
+  },
+  "ProjectedCensusFV2Rational": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.72,
+    "peak_job_commit_gib": 2.559,
+    "minimum_available_gib": 6.074
+  },
+  "ProjectedCensusFV8F": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.74,
+    "peak_job_commit_gib": 2.228,
+    "minimum_available_gib": 6.397
+  },
+  "ProjectedCensusFV2Array": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.547,
+    "minimum_available_gib": 6.098
+  },
+  "ProjectedCensusFV8G": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 8.63,
+    "peak_job_commit_gib": 2.259,
+    "minimum_available_gib": 6.385
+  },
+  "ProjectedCensusFV2ConvolutionCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.03,
+    "peak_job_commit_gib": 2.868,
+    "minimum_available_gib": 5.783
+  },
+  "ProjectedCensusFV2Modular": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.62,
+    "peak_job_commit_gib": 2.549,
+    "minimum_available_gib": 6.099
+  },
+  "ProjectedCensusFV2B": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.02,
+    "peak_job_commit_gib": 2.174,
+    "minimum_available_gib": 6.472
+  },
+  "ProjectedCensusFV2C": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.53,
+    "peak_job_commit_gib": 2.195,
+    "minimum_available_gib": 6.452
+  },
+  "ProjectedCensusFV2Comparator": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.02,
+    "peak_job_commit_gib": 2.186,
+    "minimum_available_gib": 6.455
+  },
+  "ProjectedCensusFV2Resources": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.23,
+    "peak_job_commit_gib": 2.187,
+    "minimum_available_gib": 6.457
+  },
+  "ProjectedCensusFV2SharpGreedy": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.23,
+    "peak_job_commit_gib": 2.826,
+    "minimum_available_gib": 5.846
+  },
+  "ProjectedCensusFV2Syntax": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.42,
+    "peak_job_commit_gib": 2.185,
+    "minimum_available_gib": 6.509
+  },
+  "ProjectedCensusFV2Bounded": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.212,
+    "minimum_available_gib": 6.493
+  },
+  "ProjectedCensusFV2Masks": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.486,
+    "minimum_available_gib": 6.214
+  },
+  "ProjectedCensusFV2Original": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.199,
+    "minimum_available_gib": 6.497
+  },
+  "ProjectedCensusFV2Inverse": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.83,
+    "peak_job_commit_gib": 2.214,
+    "minimum_available_gib": 6.483
+  },
+  "ProjectedCensusFV2Exact": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.522,
+    "minimum_available_gib": 6.17
+  },
+  "ProjectedCensusFV2Matrix": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.22,
+    "peak_job_commit_gib": 2.193,
+    "minimum_available_gib": 6.514
+  },
+  "ProjectedCensusFV2Explicit": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.842,
+    "minimum_available_gib": 5.866
+  },
+  "ProjectedCensusFV2Balanced": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.819,
+    "minimum_available_gib": 5.883
+  },
+  "ProjectedCensusFV2PrefixCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.851,
+    "minimum_available_gib": 5.857
+  },
+  "ProjectedCensusFV2Construct": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.829,
+    "minimum_available_gib": 5.88
+  },
+  "ProjectedCensusFV2Semantic": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.827,
+    "minimum_available_gib": 5.893
+  },
+  "ProjectedCensusFV2Uniform": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.849,
+    "minimum_available_gib": 5.87
+  },
+  "ProjectedCensusFV2BinaryCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.03,
+    "peak_job_commit_gib": 3.254,
+    "minimum_available_gib": 5.475
+  },
+  "ProjectedCensusFV2Bridge": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.861
+  },
+  "ProjectedCensusFV2ShiftCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.23,
+    "peak_job_commit_gib": 3.261,
+    "minimum_available_gib": 5.47
+  },
+  "ProjectedCensusFV2Appendix": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 2.863,
+    "minimum_available_gib": 5.868
+  },
+  "ProjectedCensusFV2Fallback": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.873
+  },
+  "ProjectedCensusFV2Forced": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.82,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.862
+  },
+  "ProjectedCensusFV2Transfer": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.839,
+    "minimum_available_gib": 5.876
+  },
+  "ProjectedCensusFV2OperationalAddition": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.43,
+    "peak_job_commit_gib": 3.866,
+    "minimum_available_gib": 4.853
+  },
+  "ProjectedCensusFV2SearchCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.83,
+    "peak_job_commit_gib": 3.261,
+    "minimum_available_gib": 5.463
+  },
+  "ProjectedCensusFV2Tuple": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.867
+  },
+  "ProjectedCensusFV2DirectBounds": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.872
+  },
+  "ProjectedCensusFV2Fraction": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.847,
+    "minimum_available_gib": 5.872
+  },
+  "ProjectedCensusFV2WireCodec": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.855
+  },
+  "ProjectedCensusFV2OperationalShift": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.43,
+    "peak_job_commit_gib": 3.875,
+    "minimum_available_gib": 4.85
+  },
+  "ProjectedCensusFV2InitialCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.43,
+    "peak_job_commit_gib": 3.26,
+    "minimum_available_gib": 5.465
+  },
+  "ProjectedCensusFV2Affine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.874
+  },
+  "ProjectedCensusFV2WireBounds": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.854,
+    "minimum_available_gib": 5.847
+  },
+  "ProjectedCensusFV2RollingMultiplication": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.63,
+    "peak_job_commit_gib": 3.874,
+    "minimum_available_gib": 4.812
+  },
+  "ProjectedCensusFV2ConcreteSelectionCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.64,
+    "peak_job_commit_gib": 3.262,
+    "minimum_available_gib": 5.433
+  },
+  "ProjectedCensusFV2Predicate": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.842
+  },
+  "ProjectedCensusFV2WireAPI": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.834
+  },
+  "ProjectedCensusFV2MultiplicationMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.83,
+    "peak_job_commit_gib": 3.891,
+    "minimum_available_gib": 4.806
+  },
+  "ProjectedCensusFV2CompleteSelectionCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.03,
+    "peak_job_commit_gib": 3.268,
+    "minimum_available_gib": 5.432
+  },
+  "ProjectedCensusFV2Converse": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.824
+  },
+  "ProjectedCensusFV2SideCNF": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 2.864,
+    "minimum_available_gib": 5.846
+  },
+  "ProjectedCensusFV2Transducer": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.1,
+    "peak_job_commit_gib": 2.848,
+    "minimum_available_gib": 5.849
+  },
+  "ProjectedCensusFV2MultiplicationPasses": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 8.03,
+    "peak_job_commit_gib": 3.874,
+    "minimum_available_gib": 4.825
+  },
+  "ProjectedCensusFV2AppendixCNF": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.859,
+    "minimum_available_gib": 5.813
+  },
+  "ProjectedCensusFV2Requests": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.842,
+    "minimum_available_gib": 5.855
+  },
+  "ProjectedCensusFV2Splice": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.84,
+    "minimum_available_gib": 5.854
+  },
+  "ProjectedCensusFV2Triple": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.858,
+    "minimum_available_gib": 5.854
+  },
+  "ProjectedCensusFV2MultiplicationCorrectness": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.23,
+    "peak_job_commit_gib": 3.874,
+    "minimum_available_gib": 4.84
+  },
+  "ProjectedCensusFV2AppendixSchedule": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.856
+  },
+  "ProjectedCensusFV2Charges": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.843,
+    "minimum_available_gib": 5.869
+  },
+  "ProjectedCensusFV2SpliceSteps": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.866
+  },
+  "ProjectedCensusFV2Evaluator": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 8.03,
+    "peak_job_commit_gib": 2.87,
+    "minimum_available_gib": 5.849
+  },
+  "ProjectedCensusFV2OperationalMultiplication": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.23,
+    "peak_job_commit_gib": 3.876,
+    "minimum_available_gib": 4.847
+  },
+  "ProjectedCensusFV2Cache": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.854,
+    "minimum_available_gib": 5.86
+  },
+  "ProjectedCensusFV2Composition": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.13,
+    "peak_job_commit_gib": 2.842,
+    "minimum_available_gib": 5.884
+  },
+  "ProjectedCensusFV2WireStack": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.85,
+    "minimum_available_gib": 5.879
+  },
+  "ProjectedCensusFV2BinaryEnumeration": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 8.23,
+    "peak_job_commit_gib": 3.885,
+    "minimum_available_gib": 4.852
+  },
+  "ProjectedCensusFV2Logged": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.851,
+    "minimum_available_gib": 5.886
+  },
+  "ProjectedCensusFV2Repeat": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.846,
+    "minimum_available_gib": 5.892
+  },
+  "ProjectedCensusFV2Time": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.837,
+    "minimum_available_gib": 5.895
+  },
+  "ProjectedCensusFV2GateSteps": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.62,
+    "peak_job_commit_gib": 2.866,
+    "minimum_available_gib": 5.872
+  },
+  "ProjectedCensusFV2CounterMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.63,
+    "peak_job_commit_gib": 3.884,
+    "minimum_available_gib": 4.847
+  },
+  "ProjectedCensusFV2Oracle": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.846,
+    "minimum_available_gib": 5.876
+  },
+  "ProjectedCensusFV2RunInside": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.875
+  },
+  "ProjectedCensusFV2Inclusion": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.847,
+    "minimum_available_gib": 5.882
+  },
+  "ProjectedCensusFV2Neighborhood": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.875
+  },
+  "ProjectedCensusFV2Stream": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.33,
+    "peak_job_commit_gib": 2.849,
+    "minimum_available_gib": 5.882
+  },
+  "ProjectedCensusFV2VerifiedEval": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.854,
+    "minimum_available_gib": 5.88
+  },
+  "ProjectedCensusFV2TupleClock": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.849,
+    "minimum_available_gib": 5.883
+  },
+  "ProjectedCensusFV2Reset": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.852,
+    "minimum_available_gib": 5.88
+  },
+  "ProjectedCensusFV2Drain": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.873
+  },
+  "ProjectedCensusFV2Reader": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.83,
+    "peak_job_commit_gib": 2.893,
+    "minimum_available_gib": 5.769
+  },
+  "ProjectedCensusFV2FactIndex": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.798
+  },
+  "ProjectedCensusFV2ComparatorCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.843,
+    "minimum_available_gib": 5.818
+  },
+  "ProjectedCensusFV2Iterations": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.848,
+    "minimum_available_gib": 5.808
+  },
+  "ProjectedCensusFV2Carry": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.854,
+    "minimum_available_gib": 5.81
+  },
+  "ProjectedCensusFV2Headers": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.825
+  },
+  "ProjectedCensusFV2TableauRules": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.847,
+    "minimum_available_gib": 5.775
+  },
+  "ProjectedCensusFV2Plan": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.24,
+    "peak_job_commit_gib": 2.859,
+    "minimum_available_gib": 5.829
+  },
+  "ProjectedCensusFV2LoopIO": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.85,
+    "minimum_available_gib": 5.827
+  },
+  "ProjectedCensusFV2Duplicate": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.854,
+    "minimum_available_gib": 5.829
+  },
+  "ProjectedCensusFV2Tail": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.85,
+    "minimum_available_gib": 5.822
+  },
+  "ProjectedCensusFV2Literal": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.845,
+    "minimum_available_gib": 5.832
+  },
+  "ProjectedCensusFV2TableauRun": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.849,
+    "minimum_available_gib": 5.785
+  },
+  "ProjectedCensusFV2Calls": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.62,
+    "peak_job_commit_gib": 2.858,
+    "minimum_available_gib": 5.719
+  },
+  "ProjectedCensusFV2LoopClock": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.843,
+    "minimum_available_gib": 5.8
+  },
+  "ProjectedCensusFV2Clauses": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.854,
+    "minimum_available_gib": 5.786
+  },
+  "ProjectedCensusFV2CertificateRow": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.854,
+    "minimum_available_gib": 5.779
+  },
+  "ProjectedCensusFV2Playback": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.851,
+    "minimum_available_gib": 5.787
+  },
+  "ProjectedCensusFV2CapTable": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.788
+  },
+  "ProjectedCensusFV2PolyLoop": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.07,
+    "peak_job_commit_gib": 2.844,
+    "minimum_available_gib": 5.793
+  },
+  "ProjectedCensusFV2SATinNP": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.84,
+    "minimum_available_gib": 5.804
+  },
+  "ProjectedCensusFV2InitialCNF": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.848,
+    "minimum_available_gib": 5.811
+  },
+  "ProjectedCensusFV2Nested": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.852,
+    "minimum_available_gib": 5.81
+  },
+  "ProjectedCensusFV2AddrStep": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.82
+  },
+  "ProjectedCensusFV2LiftTable": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.85,
+    "minimum_available_gib": 5.82
+  },
+  "ProjectedCensusFV2Flip": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.816
+  },
+  "ProjectedCensusFV2CanonicalCNF": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.843,
+    "minimum_available_gib": 5.83
+  },
+  "ProjectedCensusFV2Exhaust": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.86,
+    "minimum_available_gib": 5.82
+  },
+  "ProjectedCensusFV2AddrInit": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.93,
+    "peak_job_commit_gib": 2.851,
+    "minimum_available_gib": 5.817
+  },
+  "ProjectedCensusFV2BranchTable": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.848,
+    "minimum_available_gib": 5.799
+  },
+  "ProjectedCensusFV2Choice": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.86,
+    "minimum_available_gib": 5.814
+  },
+  "ProjectedCensusFV2Batches": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.86,
+    "minimum_available_gib": 5.813
+  },
+  "ProjectedCensusFV2Address": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.847,
+    "minimum_available_gib": 5.828
+  },
+  "ProjectedCensusFV2Dispatch": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.83,
+    "peak_job_commit_gib": 2.836,
+    "minimum_available_gib": 5.847
+  },
+  "ProjectedCensusFV2TruthTable": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.832
+  },
+  "ProjectedCensusFV2Assessment": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.835
+  },
+  "ProjectedCensusFV2SwitchPair": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.866,
+    "minimum_available_gib": 5.824
+  },
+  "ProjectedCensusFV2Assembly": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.847,
+    "minimum_available_gib": 5.823
+  },
+  "ProjectedCensusFV2PairPoly": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.847,
+    "minimum_available_gib": 5.84
+  },
+  "ProjectedCensusFV2Logarithm": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.83,
+    "peak_job_commit_gib": 3.141,
+    "minimum_available_gib": 5.556
+  },
+  "ProjectedCensusFV2UnaryParts": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.858,
+    "minimum_available_gib": 5.805
+  },
+  "ProjectedCensusFV2Halve": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.858,
+    "minimum_available_gib": 5.815
+  },
+  "ProjectedCensusFV2WidthScan": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.868,
+    "minimum_available_gib": 5.811
+  },
+  "ProjectedCensusFV2SkipBits": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.858,
+    "minimum_available_gib": 5.819
+  },
+  "ProjectedCensusFV2CircuitHeader": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.849,
+    "minimum_available_gib": 5.826
+  },
+  "ProjectedCensusFV2RangeLoop": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.827
+  },
+  "ProjectedCensusFV2GateFrame": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.859,
+    "minimum_available_gib": 5.82
+  },
+  "ProjectedCensusFV2UnaryMath": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.848,
+    "minimum_available_gib": 5.824
+  },
+  "ProjectedCensusFV2GateActions": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.858,
+    "minimum_available_gib": 5.822
+  },
+  "ProjectedCensusFV2Totalize": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.851,
+    "minimum_available_gib": 5.822
+  },
+  "ProjectedCensusFV2GateChoice": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.13,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.818
+  },
+  "ProjectedCensusFV2UnaryEq": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.858,
+    "minimum_available_gib": 5.81
+  },
+  "ProjectedCensusFV2GateWalk": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.854,
+    "minimum_available_gib": 5.84
+  },
+  "ProjectedCensusFV2GenerateCNF": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.836
+  },
+  "ProjectedCensusFV2ListScan": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.83,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.863
+  },
+  "ProjectedCensusFV2TapePrep": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.858
+  },
+  "ProjectedCensusFV2EmitRule": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.867
+  },
+  "ProjectedCensusFV2ListAccess": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.865
+  },
+  "ProjectedCensusFV2BinaryEval": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.865
+  },
+  "ProjectedCensusFV2EmitLayers": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.862,
+    "minimum_available_gib": 5.857
+  },
+  "ProjectedCensusFV2ListEmit": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.851,
+    "minimum_available_gib": 5.871
+  },
+  "ProjectedCensusFV2PreCheck": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.854,
+    "minimum_available_gib": 5.869
+  },
+  "ProjectedCensusFV2EmitCells": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.869
+  },
+  "ProjectedCensusFV2WordOps": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.865,
+    "minimum_available_gib": 5.872
+  },
+  "ProjectedCensusFV2PrefixDecision": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.859,
+    "minimum_available_gib": 5.872
+  },
+  "ProjectedCensusFV2EmitTableau": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.863
+  },
+  "ProjectedCensusFV2IterationData": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.874
+  },
+  "ProjectedCensusFV2WordTest": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.62,
+    "peak_job_commit_gib": 2.874,
+    "minimum_available_gib": 5.858
+  },
+  "ProjectedCensusFV2PrefixBuild": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.859,
+    "minimum_available_gib": 5.88
+  },
+  "ProjectedCensusFV2Cook": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.872
+  },
+  "ProjectedCensusFV2BitTab": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.879
+  },
+  "ProjectedCensusFV2Vote": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.86,
+    "minimum_available_gib": 5.858
+  },
+  "ProjectedCensusFV2PolyEnumerator": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.864
+  },
+  "ProjectedCensusFV2FieldWire": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.872
+  },
+  "ProjectedCensusFV2PadMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.866,
+    "minimum_available_gib": 5.874
+  },
+  "ProjectedCensusFV2VoteTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.871
+  },
+  "ProjectedCensusFV2CubeTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.64,
+    "peak_job_commit_gib": 2.864,
+    "minimum_available_gib": 5.812
+  },
+  "ProjectedCensusFV2EveryTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.864,
+    "minimum_available_gib": 5.817
+  },
+  "ProjectedCensusFV2FieldSum": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.834
+  },
+  "ProjectedCensusFV2VoteList": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.857,
+    "minimum_available_gib": 5.842
+  },
+  "ProjectedCensusFV2ConvolutionTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.858,
+    "minimum_available_gib": 5.823
+  },
+  "ProjectedCensusFV2FieldStep": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.858,
+    "minimum_available_gib": 5.824
+  },
+  "ProjectedCensusFV2Avoid": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.864,
+    "minimum_available_gib": 5.861
+  },
+  "ProjectedCensusFV2ModulusTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.863
+  },
+  "ProjectedCensusFV2FieldProduct": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.864
+  },
+  "ProjectedCensusFV2AvoidStep": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.86,
+    "minimum_available_gib": 5.874
+  },
+  "ProjectedCensusFV2HashValue": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.04,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.867
+  },
+  "ProjectedCensusFV2AvoidTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 3.143,
+    "minimum_available_gib": 5.591
+  },
+  "ProjectedCensusFV2HashSpec": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.867
+  },
+  "ProjectedCensusFV2SelectiveComparator": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 3.14,
+    "minimum_available_gib": 5.596
+  },
+  "ProjectedCensusFV2SeedTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.865,
+    "minimum_available_gib": 5.872
+  },
+  "ProjectedCensusFV2EncodedLoop": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.875
+  },
+  "ProjectedCensusFV2SeedList": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.863
+  },
+  "ProjectedCensusFV2PaddedEval": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.878
+  },
+  "ProjectedCensusFV2ArityTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.859,
+    "minimum_available_gib": 5.875
+  },
+  "ProjectedCensusFV2MaskTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.865,
+    "minimum_available_gib": 5.876
+  },
+  "ProjectedCensusFV2ParityRows": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.865
+  },
+  "ProjectedCensusFV2GatePop": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.882
+  },
+  "ProjectedCensusFV2GateClauses": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.878
+  },
+  "ProjectedCensusFV2CircuitClauses": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.855,
+    "minimum_available_gib": 5.879
+  },
+  "ProjectedCensusFV2ParityCompile": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.867,
+    "minimum_available_gib": 5.871
+  },
+  "ProjectedCensusFV2QueryTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.853,
+    "minimum_available_gib": 5.872
+  },
+  "ProjectedCensusFV2TupleQueries": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.88
+  },
+  "ProjectedCensusFV2CompareTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.04,
+    "peak_job_commit_gib": 2.86,
+    "minimum_available_gib": 5.866
+  },
+  "ProjectedCensusFV2SortedGrow": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.869,
+    "minimum_available_gib": 5.849
+  },
+  "ProjectedCensusFV2PruneTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.865,
+    "minimum_available_gib": 5.859
+  },
+  "ProjectedCensusFV2PrefixHash": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.866,
+    "minimum_available_gib": 5.86
+  },
+  "ProjectedCensusFV2ReplyTable": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.87,
+    "minimum_available_gib": 5.861
+  },
+  "ProjectedCensusFV2CachedPrune": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.865
+  },
+  "ProjectedCensusFV2DecodeSize": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.873,
+    "minimum_available_gib": 5.867
+  },
+  "ProjectedCensusFV2DecodeTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.856,
+    "minimum_available_gib": 5.864
+  },
+  "ProjectedCensusFV2ThresholdMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.864
+  },
+  "ProjectedCensusFV2LayerSpec": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.04,
+    "peak_job_commit_gib": 2.867,
+    "minimum_available_gib": 5.845
+  },
+  "ProjectedCensusFV2ThresholdEnumeration": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 3.144,
+    "minimum_available_gib": 5.575
+  },
+  "ProjectedCensusFV2LayerCounts": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.866,
+    "minimum_available_gib": 5.861
+  },
+  "ProjectedCensusFV2LayerLoop": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.864,
+    "minimum_available_gib": 5.845
+  },
+  "ProjectedCensusFV2LayerMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.86,
+    "minimum_available_gib": 5.854
+  },
+  "ProjectedCensusFV2BaseTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.865,
+    "minimum_available_gib": 5.862
+  },
+  "ProjectedCensusFV2LayerEnumeration": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 3.144,
+    "minimum_available_gib": 5.58
+  },
+  "ProjectedCensusFV2TaggedTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.86,
+    "minimum_available_gib": 5.85
+  },
+  "ProjectedCensusFV2BaseInverse": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.865,
+    "minimum_available_gib": 5.859
+  },
+  "ProjectedCensusFV2ProjectionInputTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.89,
+    "peak_job_commit_gib": 2.866,
+    "minimum_available_gib": 5.869
+  },
+  "ProjectedCensusFV2ExactLoop": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.862,
+    "minimum_available_gib": 5.867
+  },
+  "ProjectedCensusFV2ReciprocalTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.866,
+    "minimum_available_gib": 5.855
+  },
+  "ProjectedCensusFV2ExactMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.854
+  },
+  "ProjectedCensusFV2CoeffTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.867,
+    "minimum_available_gib": 5.862
+  },
+  "ProjectedCensusFV2BinaryInteger": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.866,
+    "minimum_available_gib": 5.862
+  },
+  "ProjectedCensusFV2ExactEnumeration": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 3.149,
+    "minimum_available_gib": 5.583
+  },
+  "ProjectedCensusFV2ArrayProduct": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 9.43,
+    "peak_job_commit_gib": 2.861,
+    "minimum_available_gib": 5.853
+  },
+  "ProjectedCensusFV2ArityBinary": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 3.15,
+    "minimum_available_gib": 5.582
+  },
+  "ProjectedCensusFV2ModulusBuild": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 7.03,
+    "peak_job_commit_gib": 2.871,
+    "minimum_available_gib": 5.853
+  },
+  "ProjectedCensusFV2RelativeTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.44,
+    "peak_job_commit_gib": 2.87,
+    "minimum_available_gib": 5.8
+  },
+  "ProjectedCensusFV2ReduceStep": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.869,
+    "minimum_available_gib": 5.829
+  },
+  "ProjectedCensusFV2ReduceTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 12.44,
+    "peak_job_commit_gib": 2.87,
+    "minimum_available_gib": 5.772
+  },
+  "ProjectedCensusFV2FourTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.869,
+    "minimum_available_gib": 5.824
+  },
+  "ProjectedCensusFV2PackedRow": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.88,
+    "minimum_available_gib": 5.817
+  },
+  "ProjectedCensusFV2RawTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.44,
+    "peak_job_commit_gib": 2.867,
+    "minimum_available_gib": 5.763
+  },
+  "ProjectedCensusFV2MatrixTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.873,
+    "minimum_available_gib": 5.75
+  },
+  "ProjectedCensusFV2PivotScan": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.86,
+    "minimum_available_gib": 5.777
+  },
+  "ProjectedCensusFV2MatrixOps": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.868,
+    "minimum_available_gib": 5.777
+  },
+  "ProjectedCensusFV2PivotTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.869,
+    "minimum_available_gib": 5.779
+  },
+  "ProjectedCensusFV2GaussTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.872,
+    "minimum_available_gib": 5.768
+  },
+  "ProjectedCensusFV2FormTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.872,
+    "minimum_available_gib": 5.796
+  },
+  "ProjectedCensusFV2InsertTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.865,
+    "minimum_available_gib": 5.808
+  },
+  "ProjectedCensusFV2CompletionTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.871,
+    "minimum_available_gib": 5.798
+  },
+  "ProjectedCensusFV2MatrixFamily": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.869,
+    "minimum_available_gib": 5.789
+  },
+  "ProjectedCensusFV2BalancedUse": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.871,
+    "minimum_available_gib": 5.8
+  },
+  "ProjectedCensusFV2BalancedConstruction": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.871,
+    "minimum_available_gib": 5.824
+  },
+  "ProjectedCensusFV2AffineWire": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.879,
+    "minimum_available_gib": 5.824
+  },
+  "ProjectedCensusFV2AffineTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.63,
+    "peak_job_commit_gib": 2.878,
+    "minimum_available_gib": 5.827
+  },
+  "ProjectedCensusFV2ForwardTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.876,
+    "minimum_available_gib": 5.827
+  },
+  "ProjectedCensusFV2LookupTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.875,
+    "minimum_available_gib": 5.829
+  },
+  "ProjectedCensusFV2InverseRowsTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.53,
+    "peak_job_commit_gib": 2.87,
+    "minimum_available_gib": 5.831
+  },
+  "ProjectedCensusFV2EntryTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.877,
+    "minimum_available_gib": 5.834
+  },
+  "ProjectedCensusFV2DecoderTable": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.864,
+    "minimum_available_gib": 5.836
+  },
+  "ProjectedCensusFV2ExpressionTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.868,
+    "minimum_available_gib": 5.839
+  },
+  "ProjectedCensusFV2ExpressionList": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.876,
+    "minimum_available_gib": 5.844
+  },
+  "ProjectedCensusFV2BatchCompiler": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.866,
+    "minimum_available_gib": 5.848
+  },
+  "ProjectedCensusFV2FoldCompiler": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.882,
+    "minimum_available_gib": 5.838
+  },
+  "ProjectedCensusFV2GuardTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.83,
+    "peak_job_commit_gib": 2.871,
+    "minimum_available_gib": 5.842
+  },
+  "ProjectedCensusFV2EntryAccess": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.87,
+    "minimum_available_gib": 5.845
+  },
+  "ProjectedCensusFV2DecoderCompiler": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.87,
+    "minimum_available_gib": 5.849
+  },
+  "ProjectedCensusFV2Rewire": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.877,
+    "minimum_available_gib": 5.846
+  },
+  "ProjectedCensusFV2ShortenTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.871,
+    "minimum_available_gib": 5.85
+  },
+  "ProjectedCensusFV2ExpressionEval": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.884,
+    "minimum_available_gib": 5.846
+  },
+  "ProjectedCensusFV2LiftWitnessTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.868,
+    "minimum_available_gib": 5.849
+  },
+  "ProjectedCensusFV2CountedParser": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.876,
+    "minimum_available_gib": 5.849
+  },
+  "ProjectedCensusFV2FormulaParser": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.868,
+    "minimum_available_gib": 5.852
+  },
+  "ProjectedCensusFV2FormulaCompiler": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.874,
+    "minimum_available_gib": 5.828
+  },
+  "ProjectedCensusFV2UnaryMaximum": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.884,
+    "minimum_available_gib": 5.84
+  },
+  "ProjectedCensusFV2ExtentTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.873,
+    "minimum_available_gib": 5.845
+  },
+  "ProjectedCensusFV2ProgramEncode": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.873,
+    "minimum_available_gib": 5.842
+  },
+  "ProjectedCensusFV2ForcedBits": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.889,
+    "minimum_available_gib": 5.823
+  },
+  "ProjectedCensusFV2ReplyValidation": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.875,
+    "minimum_available_gib": 5.842
+  },
+  "ProjectedCensusFV2JointWitness": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.883,
+    "minimum_available_gib": 5.82
+  },
+  "ProjectedCensusFV2ReplyTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.88,
+    "minimum_available_gib": 5.838
+  },
+  "ProjectedCensusFV2JointTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.883,
+    "minimum_available_gib": 5.836
+  },
+  "ProjectedCensusFV2EnumerationCall": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.874,
+    "minimum_available_gib": 5.848
+  },
+  "ProjectedCensusFV2JointQuery": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.883,
+    "minimum_available_gib": 5.828
+  },
+  "ProjectedCensusFV2MixedFold": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.26,
+    "peak_job_commit_gib": 2.885,
+    "minimum_available_gib": 5.844
+  },
+  "ProjectedCensusFV2JointSAT": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.892,
+    "minimum_available_gib": 5.817
+  },
+  "ProjectedCensusFV2BooleanChain": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.879,
+    "minimum_available_gib": 5.839
+  },
+  "ProjectedCensusFV2ForcedCover": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.887,
+    "minimum_available_gib": 5.842
+  },
+  "ProjectedCensusFV2LexTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 2.887,
+    "minimum_available_gib": 5.835
+  },
+  "ProjectedCensusFV2ForcedTupleTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.886,
+    "minimum_available_gib": 5.816
+  },
+  "ProjectedCensusFV2CutoffTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.882,
+    "minimum_available_gib": 5.841
+  },
+  "ProjectedCensusFV2AffineFilter": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.885,
+    "minimum_available_gib": 5.826
+  },
+  "ProjectedCensusFV2ProjectionGuard": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.874,
+    "minimum_available_gib": 5.848
+  },
+  "ProjectedCensusFV2ForcedResponse": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.88,
+    "minimum_available_gib": 5.836
+  },
+  "ProjectedCensusFV2CensusGuard": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.872,
+    "minimum_available_gib": 5.844
+  },
+  "ProjectedCensusFV2CoverTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.875,
+    "minimum_available_gib": 5.847
+  },
+  "ProjectedCensusFV2CensusCopies": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.872,
+    "minimum_available_gib": 5.855
+  },
+  "ProjectedCensusFV2ForcedMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.889,
+    "minimum_available_gib": 5.836
+  },
+  "ProjectedCensusFV2CensusCompiler": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.873,
+    "minimum_available_gib": 5.845
+  },
+  "ProjectedCensusFV2ForcedSchedule": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.86,
+    "peak_job_commit_gib": 3.169,
+    "minimum_available_gib": 5.539
+  },
+  "ProjectedCensusFV2SideCircuit": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.45,
+    "peak_job_commit_gib": 2.888,
+    "minimum_available_gib": 5.792
+  },
+  "ProjectedCensusFV2CensusCall": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.873,
+    "minimum_available_gib": 5.8
+  },
+  "ProjectedCensusFV2SideRoom": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.83,
+    "peak_job_commit_gib": 2.899,
+    "minimum_available_gib": 5.775
+  },
+  "ProjectedCensusFV2FirstWitness": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.877,
+    "minimum_available_gib": 5.8
+  },
+  "ProjectedCensusFV2PacketTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.88,
+    "minimum_available_gib": 5.788
+  },
+  "ProjectedCensusFV2SmallCensus": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.87,
+    "minimum_available_gib": 5.802
+  },
+  "ProjectedCensusFV2CoverReply": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.889,
+    "minimum_available_gib": 5.778
+  },
+  "ProjectedCensusFV2IncidenceTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.875,
+    "minimum_available_gib": 5.802
+  },
+  "ProjectedCensusFV2GroupExpr": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.892,
+    "minimum_available_gib": 5.78
+  },
+  "ProjectedCensusFV2ProjectedRecord": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.23,
+    "peak_job_commit_gib": 2.872,
+    "minimum_available_gib": 5.803
+  },
+  "ProjectedCensusFV2GroupTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.884,
+    "minimum_available_gib": 5.785
+  },
+  "ProjectedCensusFV2RetainTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.884,
+    "minimum_available_gib": 5.818
+  },
+  "ProjectedCensusFV2GroupCover": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.892,
+    "minimum_available_gib": 5.812
+  },
+  "ProjectedCensusFV2RecordCensus": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.875,
+    "minimum_available_gib": 5.837
+  },
+  "ProjectedCensusFV2PrefixSlice": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.896,
+    "minimum_available_gib": 5.814
+  },
+  "ProjectedCensusFV2GreedyMask": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.88,
+    "minimum_available_gib": 5.829
+  },
+  "ProjectedCensusFV2Omission": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.892,
+    "minimum_available_gib": 5.81
+  },
+  "ProjectedCensusFV2HitTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.13,
+    "peak_job_commit_gib": 2.878,
+    "minimum_available_gib": 5.829
+  },
+  "ProjectedCensusFV2BestTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.888,
+    "minimum_available_gib": 5.828
+  },
+  "ProjectedCensusFV2RoundTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.873,
+    "minimum_available_gib": 5.837
+  },
+  "ProjectedCensusFV2GreedyTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.24,
+    "peak_job_commit_gib": 2.874,
+    "minimum_available_gib": 5.837
+  },
+  "ProjectedCensusFV2ChosenTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.874,
+    "minimum_available_gib": 5.839
+  },
+  "ProjectedCensusFV2SelectedPairsTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.883,
+    "minimum_available_gib": 5.825
+  },
+  "ProjectedCensusFV2StepCases": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.881,
+    "minimum_available_gib": 5.831
+  },
+  "ProjectedCensusFV2LargeDispatch": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.88,
+    "minimum_available_gib": 5.829
+  },
+  "ProjectedCensusFV2VictimTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.13,
+    "peak_job_commit_gib": 2.883,
+    "minimum_available_gib": 5.826
+  },
+  "ProjectedCensusFV2CensusDispatch": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.881,
+    "minimum_available_gib": 5.831
+  },
+  "ProjectedCensusFV2TrimTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.893,
+    "minimum_available_gib": 5.816
+  },
+  "ProjectedCensusFV2DecodeOption": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.879,
+    "minimum_available_gib": 5.829
+  },
+  "ProjectedCensusFV2PivotalTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.889,
+    "minimum_available_gib": 5.824
+  },
+  "ProjectedCensusFV2WalkStep": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.88,
+    "minimum_available_gib": 5.825
+  },
+  "ProjectedCensusFV2PointCircuit": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.891,
+    "minimum_available_gib": 5.821
+  },
+  "ProjectedCensusFV2ProgramCap": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.878,
+    "minimum_available_gib": 5.84
+  },
+  "ProjectedCensusFV2PointCover": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.9,
+    "minimum_available_gib": 5.814
+  },
+  "ProjectedCensusFV2TraceProgram": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.13,
+    "peak_job_commit_gib": 2.873,
+    "minimum_available_gib": 5.839
+  },
+  "ProjectedCensusFV2LongField": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.897,
+    "minimum_available_gib": 5.802
+  },
+  "ProjectedCensusFV2ReverseTrace": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.52,
+    "peak_job_commit_gib": 2.891,
+    "minimum_available_gib": 5.815
+  },
+  "ProjectedCensusFV2LongOperations": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.891,
+    "minimum_available_gib": 5.811
+  },
+  "ProjectedCensusFV2CanonicalTrace": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.882,
+    "minimum_available_gib": 5.819
+  },
+  "ProjectedCensusFV2WordArray": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.04,
+    "peak_job_commit_gib": 2.888,
+    "minimum_available_gib": 5.824
+  },
+  "ProjectedCensusFV2SearchMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.82,
+    "peak_job_commit_gib": 2.875,
+    "minimum_available_gib": 5.838
+  },
+  "ProjectedCensusFV2GridTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.887,
+    "minimum_available_gib": 5.828
+  },
+  "ProjectedCensusFV2WitnessShortening": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 3.155,
+    "minimum_available_gib": 5.56
+  },
+  "ProjectedCensusFV2RowTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.886,
+    "minimum_available_gib": 5.823
+  },
+  "ProjectedCensusFV2Principal": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 3.157,
+    "minimum_available_gib": 5.559
+  },
+  "ProjectedCensusFV2EliminateTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.89,
+    "minimum_available_gib": 5.827
+  },
+  "ProjectedCensusFV2PivotList": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.889,
+    "minimum_available_gib": 5.82
+  },
+  "ProjectedCensusFV2EquationPivot": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.892,
+    "minimum_available_gib": 5.823
+  },
+  "ProjectedCensusFV2EquationStep": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.893,
+    "minimum_available_gib": 5.822
+  },
+  "ProjectedCensusFV2EquationLoop": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.904,
+    "minimum_available_gib": 5.816
+  },
+  "ProjectedCensusFV2SolveTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.893,
+    "minimum_available_gib": 5.816
+  },
+  "ProjectedCensusFV2InterpolateTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.893,
+    "minimum_available_gib": 5.813
+  },
+  "ProjectedCensusFV2PascalTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.896,
+    "minimum_available_gib": 5.812
+  },
+  "ProjectedCensusFV2DenseTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 2.901,
+    "minimum_available_gib": 5.81
+  },
+  "ProjectedCensusFV2TranslateTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.65,
+    "peak_job_commit_gib": 2.883,
+    "minimum_available_gib": 5.759
+  },
+  "ProjectedCensusFV2OrderTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.898,
+    "minimum_available_gib": 5.754
+  },
+  "ProjectedCensusFV2ChildTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 2.897,
+    "minimum_available_gib": 5.768
+  },
+  "ProjectedCensusFV2Frontier": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 2.902,
+    "minimum_available_gib": 5.783
+  },
+  "ProjectedCensusFV2NodeTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.23,
+    "peak_job_commit_gib": 2.899,
+    "minimum_available_gib": 5.785
+  },
+  "ProjectedCensusFV2PositiveDepth": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.03,
+    "peak_job_commit_gib": 2.897,
+    "minimum_available_gib": 5.779
+  },
+  "ProjectedCensusFV2LayerRootTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.892,
+    "minimum_available_gib": 5.784
+  },
+  "ProjectedCensusFV2RootBound": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.62,
+    "peak_job_commit_gib": 2.906,
+    "minimum_available_gib": 5.788
+  },
+  "ProjectedCensusFV2ExtractTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.887,
+    "minimum_available_gib": 5.8
+  },
+  "ProjectedCensusFV2RecoverTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.33,
+    "peak_job_commit_gib": 2.902,
+    "minimum_available_gib": 5.79
+  },
+  "ProjectedCensusFV2FieldPairs": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 11.44,
+    "peak_job_commit_gib": 2.899,
+    "minimum_available_gib": 5.791
+  },
+  "ProjectedCensusFV2LongTrial": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.02,
+    "peak_job_commit_gib": 2.891,
+    "minimum_available_gib": 5.8
+  },
+  "ProjectedCensusFV2TrialTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 10.84,
+    "peak_job_commit_gib": 3.778,
+    "minimum_available_gib": 4.909
+  },
+  "ProjectedCensusFV2SweepTime": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.24,
+    "peak_job_commit_gib": 2.886,
+    "minimum_available_gib": 5.823
+  },
+  "ProjectedCensusFV2AppendixMachine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.83,
+    "peak_job_commit_gib": 3.181,
+    "minimum_available_gib": 5.531
+  },
+  "ProjectedCensusFV2AppendixProof": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.22,
+    "peak_job_commit_gib": 3.166,
+    "minimum_available_gib": 5.533
+  },
+  "ProjectedCensusFV2Manuscript": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 3.171,
+    "minimum_available_gib": 5.537
+  },
+  "ProjectedCensusFV2Published": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 3.169,
+    "minimum_available_gib": 5.554
+  },
+  "ProjectedCensusFV2ArbitraryCover": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 3.18,
+    "minimum_available_gib": 5.548
+  },
+  "ProjectedCensusFV2EventualThreshold": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.62,
+    "peak_job_commit_gib": 3.17,
+    "minimum_available_gib": 5.552
+  },
+  "ProjectedCensusFV2UnaryPadded": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.42,
+    "peak_job_commit_gib": 3.17,
+    "minimum_available_gib": 5.546
+  },
+  "Research": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 6.63,
+    "peak_job_commit_gib": 3.558,
+    "minimum_available_gib": 5.151
+  },
+  "audit0": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 12.04,
+    "peak_job_commit_gib": 4.222,
+    "minimum_available_gib": 4.479
+  },
+  "audit1": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 5.43,
+    "peak_job_commit_gib": 3.107,
+    "minimum_available_gib": 5.594
+  },
+  "graph0": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 1.62,
+    "peak_job_commit_gib": 0.54,
+    "minimum_available_gib": 7.997
+  },
+  "graph90": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 1.62,
+    "peak_job_commit_gib": 0.54,
+    "minimum_available_gib": 7.988
+  },
+  "graph180": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 1.62,
+    "peak_job_commit_gib": 0.538,
+    "minimum_available_gib": 7.994
+  },
+  "graph270": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 1.62,
+    "peak_job_commit_gib": 0.548,
+    "minimum_available_gib": 7.974
+  },
+  "graph360": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 1.62,
+    "peak_job_commit_gib": 0.532,
+    "minimum_available_gib": 7.965
+  }
+}

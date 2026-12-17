@@ -1,0 +1,9 @@
+{
+  "cache": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 595.0,
+    "peak_job_commit_gib": 1.916,
+    "minimum_available_gib": 5.494
+  }
+}

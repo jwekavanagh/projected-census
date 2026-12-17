@@ -1,0 +1,1 @@
+{"declarations": 10247, "modules": 399, "proof_edges": 25214, "proofs": 6900, "reachable": {"ArbitraryCover.decoder": 3990, "CensusReview.alternative": 4171, "CensusReview.direct": 3721, "EventualThreshold.quantitative": 3770, "Principal.selective": 3946, "Published.appendix": 4187, "Published.principal": 3805, "Published.witness": 3189}, "registry": 3123, "word_tests": 9}
