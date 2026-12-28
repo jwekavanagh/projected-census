@@ -2,6 +2,8 @@
 
 James W. E. Kavanagh, *Deterministic SAT Reconstruction from Logarithmic Membership Comparability via Projected Enumeration*
 
+[alphaXiv preprint](https://www.alphaxiv.org/abs/2612.sat-reconstruction-projected-enumeration) · [Citation](#citation)
+
 Read the [paper](Projected-Census-v2.pdf), [HTML](Projected-Census-v2.html) or [editable source](manuscript.txt). The [correspondence](CORRESPONDENCE.md) covers the main text and both appendix branches. The formal conclusion is an equivalence and conditional transfers. It supplies no unconditional comparator and does not resolve P versus NP. No independent human peer review is claimed.
 
 ## Reproduce on Windows x86-64
@@ -28,4 +30,19 @@ Success requires a zero exit and the final message “Clean results match the v2
 - [Registry](registry.json) with stable IDs and references extracted from compiled declarations. [Proof edges](proofs.json) point from each theorem to the next reachable theorems. [Selected closures](paths.json) also include intermediate definitions.
 - [Scope and evidence](REPORT.md), [licenses](NOTICE) and [attribution](ATTRIBUTION.md)
 
-The internal SHA256SUMS covers every payload file except itself. Compare the external archive or Git commit digest against an independently retained value before relying on the internal checks. Proposed tag pc-fv2-v2. No tag or publication is part of the reproduction.
+The internal SHA256SUMS covers every payload file except itself. Compare the external archive or Git commit digest against an independently retained value before relying on the internal checks. Release tag `pc-fv2-v2`. No tag or publication is part of the reproduction.
+
+## Citation
+
+Cite the preprint for the mathematical results. For the verification software, see [CITATION.cff](CITATION.cff).
+
+```bibtex
+@misc{kavanagh2026sat,
+  author = {Kavanagh, James W. E.},
+  title = {{Deterministic SAT Reconstruction from Logarithmic Membership Comparability via Projected Enumeration}},
+  year = {2026},
+  publisher = {alphaXiv},
+  note = {Preprint},
+  url = {https://www.alphaxiv.org/abs/2612.sat-reconstruction-projected-enumeration}
+}
+```

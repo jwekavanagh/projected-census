@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the preprint for the results and identify the verification package version when using the software."
+type: software
+title: "Projected Census v2"
+version: "pc-fv2-v2"
+authors:
+  - family-names: Kavanagh
+    given-names: James W. E.
+license: Apache-2.0
+repository-code: "https://github.com/jwekavanagh/projected-census"
+url: "https://github.com/jwekavanagh/projected-census/releases/tag/pc-fv2-v2"
+preferred-citation:
+  type: unpublished
+  title: "Deterministic SAT Reconstruction from Logarithmic Membership Comparability via Projected Enumeration"
+  authors:
+    - family-names: Kavanagh
+      given-names: James W. E.
+  year: 2026
+  notes: "alphaXiv preprint"
+  license: CC-BY-4.0
+  url: "https://www.alphaxiv.org/abs/2612.sat-reconstruction-projected-enumeration"
