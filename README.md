@@ -2,7 +2,7 @@
 
 James W. E. Kavanagh, *Deterministic SAT Reconstruction from Logarithmic Membership Comparability via Projected Enumeration*
 
-[alphaXiv preprint](https://www.alphaxiv.org/abs/2612.sat-reconstruction-projected-enumeration) · [Citation](#citation)
+[alphaXiv preprint](https://www.alphaxiv.org/abs/2612.sat-reconstruction-projected-enumeration) · [DOI: 10.83249/ymme-ed63](https://doi.org/10.83249/ymme-ed63) · [Citation](#citation)
 
 Read the [paper](Projected-Census-v2.pdf), [HTML](Projected-Census-v2.html) or [editable source](manuscript.txt). The [correspondence](CORRESPONDENCE.md) covers the main text and both appendix branches. The formal conclusion is an equivalence and conditional transfers. It supplies no unconditional comparator and does not resolve P versus NP. No independent human peer review is claimed.
 
@@ -43,6 +43,7 @@ Cite the preprint for the mathematical results. For the verification software, s
   year = {2026},
   publisher = {alphaXiv},
   note = {Preprint},
+  doi = {10.83249/ymme-ed63},
   url = {https://www.alphaxiv.org/abs/2612.sat-reconstruction-projected-enumeration}
 }
 ```
